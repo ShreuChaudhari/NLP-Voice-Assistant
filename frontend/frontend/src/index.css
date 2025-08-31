@@ -1,0 +1,124 @@
+/* Fullscreen center */
+.container-centered {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #1e1e1e;
+}
+
+.chat-box {
+  width: 380px;
+  background: #2a2a2a;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.messages {
+  flex: 1;
+  overflow-y: auto;
+  background: #3a3a3a;
+  border-radius: 12px;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+.message {
+  margin-bottom: 10px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  line-height: 1.4;
+}
+
+.message.user {
+  background: #6a5acd;
+  color: #fff;
+  align-self: flex-end;
+}
+
+.message.assistant {
+  background: #444;
+  color: #fff;
+  align-self: flex-start;
+}
+
+.hint {
+  color: #bbb;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Record button */
+.record-btn {
+  width: 100%;
+  background: #7d00ff;
+  border: none;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.record-btn:hover {
+  transform: scale(1.05);
+  background: #9b4dff;
+}
+
+.record-btn:active {
+  transform: scale(0.95);
+}
+
+.record-btn.active {
+  background: #ff004c;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(255,0,76,0.7); }
+  70% { box-shadow: 0 0 0 15px rgba(255,0,76,0); }
+  100% { box-shadow: 0 0 0 0 rgba(255,0,76,0); }
+}
+
+/* Floating dots loader */
+.dots-loader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 12px 0;
+}
+
+.dots-loader span {
+  width: 10px;
+  height: 10px;
+  margin: 0 4px;
+  background: #fff;
+  border-radius: 50%;
+  display: inline-block;
+  animation: bounce 1.2s infinite;
+}
+
+.dots-loader span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.dots-loader span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes bounce {
+  0%, 80%, 100% { transform: scale(0.7); opacity: 0.5; }
+  40% { transform: scale(1); opacity: 1; }
+}

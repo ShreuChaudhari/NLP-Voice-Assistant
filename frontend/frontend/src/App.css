@@ -1,0 +1,85 @@
+/* Add or replace these pieces in App.css */
+html, body {
+  height: 100%;
+  margin: 0;
+  background: #1a1a1a;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.container-centered {
+  display: flex;
+  justify-content: center; /* center horizontally */
+  align-items: center;     /* center vertically */
+  height: 100vh;           /* take full viewport height */
+  width: 100vw;            /* take full viewport width */
+}
+.chat-box {
+  background: #2c2c2c;
+  border-radius: 16px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.6);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  height: 75vh;
+  width: 520px;
+  max-width: 96%;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 12px;
+  font-size: 26px;
+}
+
+.messages {
+  flex: 1;
+  overflow-y: auto;
+  margin-bottom: 14px;
+  padding: 12px;
+  background: #3a3a3a;
+  border-radius: 8px;
+}
+
+.message {
+  margin: 8px 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  max-width: 80%;
+}
+
+.message.user {
+  background: #0078ff;
+  align-self: flex-end;
+}
+
+.message.assistant {
+  background: #555;
+  align-self: flex-start;
+}
+
+.hint {
+  color: #ccc;
+  font-style: italic;
+}
+
+.loading {
+  text-align: center;
+  color: #ddd;
+  margin-top: 6px;
+}
+
+.record-btn {
+  background: #6a0dad;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.record-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
