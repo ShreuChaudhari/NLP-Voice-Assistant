@@ -7,3 +7,4 @@ pydub
 requests
 librosa
 soundfile
+openai-whisper
